@@ -1,4 +1,4 @@
-# 🐟 Fish Weight Prediction using Regression Analysis
+# 🐟 Fish Weight Prediction using Regression Analysis.
 
 ## 📌 Overview
 This project performs a comprehensive regression analysis to predict the weight of fish using easily measurable physical characteristics such as length, height, and width. The study compares multiple regression models and selects the best-performing model based on prediction accuracy.
